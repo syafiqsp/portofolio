@@ -201,7 +201,9 @@ section{padding:clamp(64px,9vw,110px) 0}
 .thumbs button:hover{opacity:1;transform:translateY(-2px)}
 .thumbs button[aria-current=true]{border-color:var(--lime);opacity:1}
 .vbtn{background:transparent;border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:999px;padding:7px 13px;font:600 13px inherit;font-family:inherit;cursor:pointer}
+.vbtn{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
 .vbtn:hover{background:rgba(255,255,255,.1)}
+.fs .vbtn{background:var(--lime);color:var(--g900);border-color:var(--lime)}
 .fs .viewer{position:fixed;inset:0;z-index:60;border-radius:0;margin:0;display:flex;flex-direction:column}
 .fs .stage{flex:1;aspect-ratio:auto}
 @media(max-width:560px){.thumbs button{width:92px}.arrow{width:38px;height:38px}}
@@ -382,7 +384,7 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
         <img id="sa" src="assets/slides/s01.webp" alt="Slide 1: Sampul"><img id="sb" class="out" alt="">
         <button class="arrow n" id="next" aria-label="Berikutnya">›</button>
       </div>
-      <div class="vbar"><span class="cap" id="cap"></span><span id="count"></span><button class="vbtn" id="fsbtn" type="button">⛶ Layar penuh</button></div>
+      <div class="vbar"><span class="cap" id="cap"></span><span id="count"></span><button class="vbtn" id="fsbtn" type="button" aria-pressed="false"></button></div>
       <div class="prog"><i id="prog"></i></div>
       <div class="thumbs" id="thumbs"></div>
     </div>
@@ -485,9 +487,25 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
   }
   document.getElementById('prev').onclick=function(){go(i-1)};
   document.getElementById('next').onclick=function(){go(i+1)};
-  document.getElementById('fsbtn').onclick=function(){document.body.classList.toggle('fs')};
+  var fsb=document.getElementById('fsbtn'),
+      icoOpen='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>',
+      icoClose='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
+  function setFs(on){
+    document.body.classList.toggle('fs',on);
+    fsb.innerHTML=on?icoClose+'<span>Tutup layar penuh</span>':icoOpen+'<span>Layar penuh</span>';
+    fsb.setAttribute('aria-pressed',on?'true':'false');
+    if(document.fullscreenElement&&!on&&document.exitFullscreen)document.exitFullscreen().catch(function(){});
+  }
+  fsb.onclick=function(){
+    var on=!document.body.classList.contains('fs');
+    setFs(on);
+    if(on&&viewerEl.requestFullscreen)viewerEl.requestFullscreen().catch(function(){});
+  };
+  var viewerEl=document.getElementById('viewer');
+  document.addEventListener('fullscreenchange',function(){if(!document.fullscreenElement&&document.body.classList.contains('fs'))setFs(false)});
+  setFs(false);
   document.addEventListener('keydown',function(e){
-    if(e.key==='Escape')return document.body.classList.remove('fs');
+    if(e.key==='Escape')return setFs(false);
     var r=stage.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
     if(e.key==='ArrowRight')go(i+1);else if(e.key==='ArrowLeft')go(i-1);
   });
