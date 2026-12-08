@@ -7,7 +7,14 @@
 <meta name="description" content="Portofolio Fatahillah Syafiq, S.P. Agronomis UGM: produksi melon hidroponik, sistem IoT greenhouse, dan analisis data agronomi.">
 <meta property="og:title" content="Fatahillah Syafiq, S.P. — Portofolio">
 <meta property="og:description" content="Agronomis yang mengubah data lapangan menjadi keputusan produksi.">
-<meta property="og:image" content="assets/slides/s01.webp">
+<meta property="og:image" content="https://syafiqsp.github.io/portofolio/assets/slides/s01.webp">
+<meta property="og:url" content="https://syafiqsp.github.io/portofolio/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://syafiqsp.github.io/portofolio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b2416'/%3E%3Cpath d='M18 46c0-16 10-28 30-30-2 20-14 30-30 30z' fill='%23b6e36a'/%3E%3Cpath d='M20 44l16-16' stroke='%230b2416' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/foto-profil.webp">
+<script>document.documentElement.classList.add('js')</script>
 <meta name="theme-color" content="#0b2416">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,7 +44,11 @@ section{padding:clamp(64px,9vw,110px) 0}
 .logo .mk{width:34px;height:34px;border-radius:10px;background:var(--lime);color:var(--g900);display:grid;place-items:center;font-size:14px}
 .links{display:flex;gap:4px;align-items:center}
 .links a{color:#d7e8dc;text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:999px;transition:color .2s,background .2s}
-.links a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.links a:hover,.links a.on{color:#fff;background:rgba(255,255,255,.1)}
+.nw{white-space:nowrap}
+.totop{position:fixed;right:18px;bottom:18px;z-index:45;width:46px;height:46px;border-radius:50%;border:0;background:var(--lime);color:var(--g900);font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.2);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
 .nav.solid{background:rgba(11,36,22,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 0}
 .btn{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 inherit;font-family:inherit;padding:13px 20px;border-radius:999px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
 .btn:hover{transform:translateY(-2px)}
@@ -190,9 +201,9 @@ section{padding:clamp(64px,9vw,110px) 0}
 footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-align:center}
 
 /* REVEAL ANIMATION */
-.rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-.rv.l{transform:translateX(-32px)}.rv.r{transform:translateX(32px)}
-.rv.in{opacity:1;transform:none}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.l{transform:translateX(-32px)}.js .rv.r{transform:translateX(32px)}
+.js .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
 .hero .rv{transition-duration:1s}
 
@@ -229,7 +240,7 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
   <div class="wrap">
     <div>
       <span class="eyebrow rv">Portofolio 2026</span>
-      <h1 class="rv d1">Fatahillah Syafiq, S.P.<br><span class="hl">Agronomis</span> berbasis data.</h1>
+      <h1 class="rv d1"><span class="nw">Fatahillah Syafiq,</span> <span class="nw">S.P.</span><br><span class="hl">Agronomis</span> berbasis data.</h1>
       <p class="role rv d2">Supervisor Produksi Greenhouse Hidroponik — fokus pada <span class="typed" id="typed">melon hidroponik</span></p>
       <div class="chips rv d3">
         <span class="chip">🌱 Melon hidroponik</span><span class="chip">📡 IoT greenhouse</span><span class="chip">📊 Analisis data</span><span class="chip">📋 Penyusunan SOP</span>
@@ -241,7 +252,7 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
     </div>
     <div class="portrait rv r d2">
       <div class="ring"></div>
-      <img src="assets/foto-profil.webp" alt="Foto Fatahillah Syafiq" width="640" height="792">
+      <img src="assets/foto-profil.webp" alt="Foto Fatahillah Syafiq" width="640" height="792" fetchpriority="high">
       <div class="badge b1"><span class="ic">🎓</span><span><b>UGM</b>S1 Agronomi</span></div>
       <div class="badge b2"><span class="ic">🍈</span><span><b>2 × 720 m²</b>Greenhouse rakit apung</span></div>
     </div>
@@ -336,7 +347,7 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
     <div class="viewer rv d2" id="viewer">
       <div class="stage" id="stage">
         <button class="arrow p" id="prev" aria-label="Sebelumnya">‹</button>
-        <img id="sa" alt=""><img id="sb" class="out" alt="">
+        <img id="sa" src="assets/slides/s01.webp" alt="Slide 1: Sampul"><img id="sb" class="out" alt="">
         <button class="arrow n" id="next" aria-label="Berikutnya">›</button>
       </div>
       <div class="vbar"><span class="cap" id="cap"></span><span id="count"></span><button class="vbtn" id="fsbtn" type="button">⛶ Layar penuh</button></div>
@@ -361,6 +372,7 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
   </div>
 </section>
 
+<button class="totop" id="totop" aria-label="Kembali ke atas">↑</button>
 <footer>© 2026 Fatahillah Syafiq, S.P. · Sleman, D.I. Yogyakarta</footer>
 
 <script>
@@ -369,7 +381,12 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
 
   // nav background on scroll
   var nav=document.getElementById('nav');
-  function onScroll(){nav.classList.toggle('solid',window.scrollY>40)}
+  var tt=document.getElementById('totop');tt.onclick=function(){scrollTo({top:0,behavior:reduce?'auto':'smooth'})};
+  var secs=['tentang','karier','keahlian','portofolio','kontak'].map(function(id){return document.getElementById(id)}),
+      nl=document.querySelectorAll('.links a[href^="#"]');
+  function onScroll(){var y=window.scrollY;nav.classList.toggle('solid',y>40);tt.classList.toggle('show',y>700);
+    var cur='';secs.forEach(function(sec){if(sec.offsetTop-140<=y)cur=sec.id});
+    nl.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur&&!a.classList.contains('btn'))})}
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
   // count-up

@@ -1,7 +1,15 @@
 # Portofolio Fatahillah Syafiq, S.P.
 
-Laman portofolio statis untuk GitHub Pages. Tidak perlu build.
+Laman portofolio statis untuk GitHub Pages: https://syafiqsp.github.io/portofolio/
 
-- `index.html` : penampil slide (panah, keyboard, geser, layar penuh)
-- `assets/slides` dan `assets/thumbs` : gambar slide
-- `assets/Portofolio_Fatahillah_Syafiq.pdf` : berkas PDF yang bisa diunduh
+Struktur folder (jangan diratakan saat mengunggah):
+
+```
+index.html
+404.html
+assets/
+  foto-profil.webp, greenhouse.webp, melon.webp
+  Portofolio_Fatahillah_Syafiq.pdf
+  slides/  s01.webp … s19.webp
+  thumbs/  t01.webp … t19.webp
+```
