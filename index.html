@@ -170,6 +170,24 @@ section{padding:clamp(64px,9vw,110px) 0}
 .job p{grid-column:2;margin:6px 0 0;font-size:14.5px;color:#34473b}
 @media(max-width:640px){.job .card{grid-template-columns:1fr}.job p{grid-column:1}}
 
+/* AWARDS */
+.awards{background:linear-gradient(180deg,var(--bg),#e8f2e6)}
+.aw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.aw{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;position:relative;overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s}
+.aw::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--melon),var(--lime))}
+.aw:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(16,35,26,.1)}
+.aw .yr{display:inline-block;font-weight:700;font-size:13px;color:var(--g700);background:#eaf6df;border-radius:999px;padding:4px 12px}
+.aw h3{margin:12px 0 2px;font-size:18px;line-height:1.3}
+.aw .org{color:var(--g500);font-size:14px;font-weight:600}
+.aw p{margin:8px 0 0;font-size:14.5px;color:#34473b}
+.trn{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.trn h3{margin:0 0 6px;font-size:19px}
+.trn ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.trn li{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--line);font-size:14.5px;line-height:1.45}
+.trn li>span{font-weight:700;color:var(--g500)}
+.trn small{display:block;color:var(--mut);font-size:13px}
+@media(max-width:900px){.aw-grid{grid-template-columns:1fr}.trn ul{grid-template-columns:1fr}}
+
 /* SKILLS */
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
 .sk{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;position:relative;overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s}
@@ -260,6 +278,7 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
     <nav class="links">
       <a href="#tentang">Tentang</a>
       <a href="#karier">Karier</a>
+      <a href="#penghargaan">Penghargaan</a>
       <a href="#keahlian">Keahlian</a>
       <a href="#portofolio">Portofolio</a>
       <a href="assets/CV_Fatahillah_Syafiq_2026.pdf" target="_blank" rel="noopener">Unduh CV</a>
@@ -359,8 +378,29 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
   </div>
 </section>
 
+<!-- AWARDS -->
+<section class="awards" id="penghargaan">
+  <div class="wrap">
+    <span class="eyebrow rv">Penghargaan dan pelatihan</span>
+    <h2 class="title rv d1">Diakui lewat program dan pelatihan</h2>
+    <div class="aw-grid">
+      <div class="aw rv"><span class="yr">2024</span><h3>Presenter Knowledge Day</h3><span class="org">Yayasan Edu Farmers International</span><p>Presenter pada acara bertema Unlocking Maize Potential and Bridging the Yield Gap.</p></div>
+      <div class="aw rv d1"><span class="yr">2023</span><h3>Pemenang 40 Proposal Terbaik dan Terdanai PFmuda</h3><span class="org">Pertamina Foundation · Tim Pinihan</span><p>Kategori Start-Up. Proyek pendampingan budidaya, pascapanen, dan pemasaran olahan rempah untuk kemandirian petani.</p></div>
+      <div class="aw rv d2"><span class="yr">2023</span><h3>Grantee Global Future Builder</h3><span class="org">Pijar Foundation · Pinihan</span><p>Penerima program mentoring dan pendanaan untuk komunitas inovatif berskala nasional.</p></div>
+    </div>
+    <div class="trn rv"><h3>Pelatihan</h3><ul>
+      <li><span>2026</span><div>Analisis Data dan Principal Component Analysis dengan R<small>Oriza Institute · 10 JP</small></div></li>
+      <li><span>2026</span><div>Terjemahkan Data, Kabarkan Fakta!<small>Diskominfo Kota Semarang · 4 JP</small></div></li>
+      <li><span>2023</span><div>Pemasaran Digital Dasar, Digital Talent Scholarship<small>Kominfo · 13 JP</small></div></li>
+      <li><span>2023</span><div>Workshop Smart Sentra bagi IKM (2 sesi)<small>Kementerian Perindustrian RI</small></div></li>
+      <li><span>2022</span><div>Lean Six Sigma Yellow Belt<small>People Upgrade ID</small></div></li>
+      <li><span>2021</span><div>GMP, HACCP, ISO 22000:2018, dan FSSC 22000<small>Makin Ahli</small></div></li>
+    </ul></div>
+  </div>
+</section>
+
 <!-- SKILLS -->
-<section id="keahlian" style="padding-top:0">
+<section id="keahlian">
   <div class="wrap">
     <span class="eyebrow rv">Kompetensi</span>
     <h2 class="title rv d1">Gabungan lapangan, teknologi, dan tim</h2>
@@ -376,7 +416,7 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
 <section class="gallery" id="portofolio">
   <div class="wrap">
     <span class="eyebrow rv">Dokumen portofolio</span>
-    <h2 class="title rv d1">Hasil kerja dalam 19 halaman</h2>
+    <h2 class="title rv d1">Hasil kerja dalam 20 halaman</h2>
     <p class="lead rv d2">Dokumentasi lapangan, sistem IoT, analisis data, SOP, dan laporan. Data internal perusahaan sudah disamarkan.</p>
     <div class="viewer rv d2" id="viewer">
       <div class="stage" id="stage">
@@ -400,7 +440,7 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
     <div class="cards">
       <a class="cc rv d2" href="https://wa.me/6285781802382" target="_blank" rel="noopener"><span class="ic">💬</span><span><small>WhatsApp</small><b>0857-8180-2382</b></span></a>
       <a class="cc rv d3" href="mailto:ftsyafiq@gmail.com"><span class="ic">✉️</span><span><small>Email</small><b>ftsyafiq@gmail.com</b></span></a>
-      <a class="cc rv d4" href="assets/Portofolio_Fatahillah_Syafiq.pdf" download><span class="ic">📘</span><span><small>Portofolio lengkap</small><b>Unduh PDF (19 halaman)</b></span></a>
+      <a class="cc rv d4" href="assets/Portofolio_Fatahillah_Syafiq.pdf" download><span class="ic">📘</span><span><small>Portofolio lengkap</small><b>Unduh PDF (20 halaman)</b></span></a>
     </div>
     <div class="cta" style="justify-content:center">
       <a class="btn lime rv d4" href="assets/CV_Fatahillah_Syafiq_2026.pdf" target="_blank" rel="noopener">📄 Unduh CV</a>
@@ -418,7 +458,7 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
   // nav background on scroll
   var nav=document.getElementById('nav');
   var tt=document.getElementById('totop');tt.onclick=function(){scrollTo({top:0,behavior:reduce?'auto':'smooth'})};
-  var secs=['tentang','karier','keahlian','portofolio','kontak'].map(function(id){return document.getElementById(id)}),
+  var secs=['tentang','karier','penghargaan','keahlian','portofolio','kontak'].map(function(id){return document.getElementById(id)}),
       nl=document.querySelectorAll('.links a[href^="#"]');
   function onScroll(){var y=window.scrollY;nav.classList.toggle('solid',y>40);tt.classList.toggle('show',y>700);
     var cur='';secs.forEach(function(sec){if(sec.offsetTop-140<=y)cur=sec.id});
@@ -465,16 +505,16 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
       box.appendChild(l)}}
 
   // slide viewer
-  var N=19,caps=["Sampul","Profil","Pencapaian dalam angka","Perjalanan karier","Pengalaman di luar pekerjaan utama","Pendampingan petani dan proyek lapangan","Dua peran dalam satu tahun","Seluruh tahapan budidaya melon","Kegiatan harian di greenhouse","Sistem IoT yang dioperasikan","Menjalankan dan memantau IoT","Proyeksi bobot buah dan sensus kualitas","Laporan kualitas air nutrisi 3× sehari","Alat digital untuk kerja kebun","5 SOP yang disusun","Laporan untuk manajemen dan konsultan","Nursery, pra-tanam, dan riset","Gabungan lapangan, teknologi, dan tim","Mari berdiskusi"];
+  var N=20,ORD=[1,2,3,4,5,20,6,7,8,9,10,11,12,13,14,15,16,17,18,19],caps=["Sampul","Profil","Pencapaian dalam angka","Perjalanan karier","Pengalaman di luar pekerjaan utama","Penghargaan dan pelatihan","Pendampingan petani dan proyek lapangan","Dua peran dalam satu tahun","Seluruh tahapan budidaya melon","Kegiatan harian di greenhouse","Sistem IoT yang dioperasikan","Menjalankan dan memantau IoT","Proyeksi bobot buah dan sensus kualitas","Laporan kualitas air nutrisi 3× sehari","Alat digital untuk kerja kebun","5 SOP yang disusun","Laporan untuk manajemen dan konsultan","Nursery, pra-tanam, dan riset","Gabungan lapangan, teknologi, dan tim","Mari berdiskusi"];
   var i=0,front=document.getElementById('sa'),back=document.getElementById('sb'),
       cap=document.getElementById('cap'),cnt=document.getElementById('count'),prog=document.getElementById('prog'),
       th=document.getElementById('thumbs'),stage=document.getElementById('stage'),btns=[];
   function pad(n){return n<10?'0'+n:''+n}
   for(var j=1;j<=N;j++)(function(j){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Slide '+j+': '+caps[j-1]);
-    var im=document.createElement('img');im.src='assets/thumbs/t'+pad(j)+'.webp';im.alt='';im.loading='lazy';b.appendChild(im);
+    var im=document.createElement('img');im.src='assets/thumbs/t'+pad(ORD[j-1])+'.webp';im.alt='';im.loading='lazy';b.appendChild(im);
     b.onclick=function(){go(j-1)};th.appendChild(b);btns.push(b)})(j);
   function go(n,first){
-    i=(n+N)%N;var src='assets/slides/s'+pad(i+1)+'.webp';
+    i=(n+N)%N;var src='assets/slides/s'+pad(ORD[i])+'.webp';
     if(first){front.src=src}else{
       back.onload=function(){back.classList.remove('out');front.classList.add('out');var t=front;front=back;back=t;back.onload=null};
       back.src=src;
@@ -483,7 +523,7 @@ footer{background:var(--g950);color:#86a593;font-size:13px;padding:22px 0;text-a
     cap.textContent=caps[i];cnt.textContent=(i+1)+' / '+N;prog.style.width=((i+1)/N*100)+'%';
     btns.forEach(function(b,k){b.setAttribute('aria-current',k===i?'true':'false')});
     var b=btns[i];th.scrollTo({left:b.offsetLeft-th.clientWidth/2+b.clientWidth/2,behavior:first?'auto':'smooth'});
-    new Image().src='assets/slides/s'+pad(((i+1)%N)+1)+'.webp';
+    new Image().src='assets/slides/s'+pad(ORD[(i+1)%N])+'.webp';
   }
   document.getElementById('prev').onclick=function(){go(i-1)};
   document.getElementById('next').onclick=function(){go(i+1)};
