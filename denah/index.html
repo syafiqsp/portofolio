@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Denah dan tata letak tanam, Fatahillah Syafiq</title>
+<meta name="description" content="Contoh denah lahan, petak percobaan, bedengan, dan titik tanam yang digambar Fatahillah Syafiq pada 2019–2026.">
+<meta property="og:title" content="Denah dan tata letak tanam, Fatahillah Syafiq">
+<meta property="og:description" content="Contoh denah lahan, petak percobaan, bedengan, dan titik tanam yang bisa dijelajahi langsung.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://syafiqsp.github.io/portofolio/denah/">
+<meta property="og:image" content="https://syafiqsp.github.io/portofolio/denah/img/pratinjau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://syafiqsp.github.io/portofolio/denah/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f9bd2f'/%3E%3Cpath d='M6 9l12-3 8 6-4 13-14 1z' fill='%232d404a'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f9bd2f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap">
+<style>
+:root{--ink:#141b1e;--soft:#4c585d;--slate:#2d404a;--slate-d:#1f2e36;--yellow:#f9bd2f;--teal:#2cc4bf;--soil:#bb9d72;--soil-d:#8f7452;--line:#d5dadb;--field:#f3f4f1;--ok:#3fae78;--bad:#e8685f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:68px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:400 17px/1.55 Overpass,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.3vw,56px)}
+h2{font-size:clamp(28px,3.2vw,42px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0;max-width:62ch}
+a{color:inherit;text-underline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+button,select{font:600 16px/1.2 Overpass,"Segoe UI",Arial,sans-serif;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.wrap{max-width:calc(1240px + 10vw);margin-inline:auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(48px,7vw,96px)}
+.field{background:var(--field)}
+.head{display:grid;gap:14px;margin-bottom:clamp(24px,3vw,40px)}
+.head p,.soft{color:var(--soft)}
+.cols{display:grid;gap:clamp(24px,4vw,56px);align-items:start}
+@media(min-width:880px){.cols{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}.cols.flip{grid-template-columns:minmax(0,4fr) minmax(0,7fr)}}
+
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;gap:28px;align-items:center;max-width:none}
+header b{flex:none;font-weight:800}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav a{flex:none;padding:18px 10px 14px;font-size:15px;font-weight:600;text-decoration:none;border-bottom:3px solid transparent}
+nav a:hover{border-color:var(--line)}
+nav a[aria-current]{border-color:var(--yellow)}
+@media(max-width:560px){header b{display:none}nav{margin-left:-10px}}
+@media(max-width:1019px){.map figcaption{position:static;max-width:none;padding-inline:max(5vw,16px)}}
+
+/* pembuka */
+.hero{display:grid;background:var(--yellow);grid-template-areas:"intro" "map" "read"}
+.intro{grid-area:intro;display:grid;gap:18px;align-content:end;padding:clamp(28px,4vw,56px) max(5vw,16px) 22px}
+.intro p{font-size:19px;line-height:1.5}
+.intro .tip{font-size:16px}
+.now{grid-area:read;padding:20px max(5vw,16px) 28px}
+.map{grid-area:map;position:relative;background:var(--slate-d)}
+.map svg{display:block;width:100%;height:auto}
+@media(min-width:1020px){.hero{grid-template:"intro map" auto "read map" 1fr / minmax(0,1fr) minmax(0,54vw)}.intro{padding-top:clamp(28px,6vw,96px)}.now{padding-top:0}.map{align-self:stretch;min-height:49.35vw}.map svg{position:absolute;inset:0;height:100%}}
+.map figcaption{position:absolute;left:0;bottom:0;background:#fff;padding:8px 14px 6px;font-size:14px;line-height:1.35;max-width:min(320px,80%)}
+.plot{fill:var(--yellow);fill-opacity:0;stroke:transparent;stroke-width:5;stroke-linejoin:round;cursor:pointer;transition:fill-opacity .2s;outline:none}
+.plot:hover{fill-opacity:.3}
+.plot:focus-visible{stroke:#fff}
+.plot[aria-pressed=true]{fill-opacity:.5;stroke:#fff}
+.read{background:#fff;padding:18px 20px 16px;display:grid;gap:6px;max-width:460px;min-height:166px;align-content:start}
+.read strong{font-size:27px;font-weight:800;line-height:1.1}
+.go{justify-self:start;margin-top:8px;background:var(--slate);color:#fff;border:0;padding:13px 18px 11px;min-height:44px}
+.go:hover{background:var(--slate-d)}
+.go[hidden]{display:none}
+
+/* pilihan */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.tabs button,.chips button,.ghost{background:#fff;border:2px solid var(--slate);padding:11px 16px 8px;min-height:44px}
+.tabs button:hover,.chips button:hover,.ghost:hover{background:var(--field)}
+.field .tabs button:hover,.field .ghost:hover{background:#fff;border-color:var(--ink)}
+.tabs button[aria-pressed=true]{background:var(--slate);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border-width:1px;padding-inline:12px;font-size:15px}
+.chips button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow)}
+.side{display:grid;gap:18px}
+.say{font-weight:600;border-top:3px solid var(--yellow);padding-top:12px;min-height:88px}
+.ghost{justify-self:start}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 18px}
+dt{color:var(--soft)}dd{margin:0;font-weight:600}
+
+/* petak percobaan */
+.row{display:grid;gap:6px;margin-bottom:16px}
+.row>span,.colh{font-weight:700}
+@media(min-width:620px){.row{grid-template-columns:84px 1fr;align-items:center}}
+.cells{display:flex;gap:5px}.cells+.cells{margin-top:5px}
+.cell{flex:1;border:0;background:var(--slate);color:#fff;font-size:14px;padding:3px 0 0;transition:background .25s,color .25s,transform .25s}
+.cells .cell{height:clamp(104px,12vw,136px)}
+.cells.low .cell{height:78px}
+.cell:hover{background:#45606d}
+.cell[aria-pressed=true]{background:var(--yellow);color:var(--ink)}
+.cell i{font-style:normal}
+@media(max-width:759px){.cells:not(.low) .cell i{writing-mode:vertical-rl;transform:rotate(180deg)}}
+.corn{position:relative;height:clamp(360px,42vw,470px);margin-inline:52px}
+.corn .cell,.corn span{position:absolute}
+.corn .cell{border:2px solid #fff;font-size:clamp(13px,1.6vw,15px)}
+.corn .water{left:0;right:0;background:#9fdcee;display:grid;place-items:center;font-weight:600;font-size:15px}
+.corn .road{background:var(--soil-d)}
+.corn .bl{width:46px;font-weight:700;font-size:14px;display:grid;align-items:center}
+.pots{display:grid;grid-template-columns:repeat(3,1fr);gap:6px clamp(10px,3vw,34px)}
+.pots .cell{height:50px;font-size:14px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0}
+.pots .cell::after{content:"";width:44px;height:20px;background:radial-gradient(circle,currentColor 3px,transparent 3.6px) 0 0/25% 50%;opacity:.75}
+@media(max-width:480px){.pots .cell{gap:5px}.pots .cell::after{width:36px;background-image:radial-gradient(circle,currentColor 2.4px,transparent 3px)}}
+figure{margin:0}
+figure>button{display:block;width:100%;padding:0;border:1px solid var(--line);background:#fff;overflow:hidden}
+figure>button:hover{border-color:var(--slate)}
+figure>button img{width:100%}
+figcaption{font-size:15px;color:var(--soft);padding-top:10px;max-width:70ch}
+figcaption b{color:var(--ink);display:block;font-size:17px}
+.photos{margin-top:clamp(36px,5vw,64px)}
+
+/* bedengan */
+.beds svg{width:100%;height:auto;max-height:640px;display:block}
+.bed{fill:var(--soil);cursor:pointer;transition:fill .2s;transform-box:fill-box;transform-origin:50% 100%}
+.bed:hover,.bed.on{fill:var(--yellow)}
+.beds text{font:700 1.05px Overpass,Arial,sans-serif;fill:var(--ink)}
+.flow{stroke:#2a7fa8;stroke-width:.28;fill:none;stroke-dasharray:1.1 .7}
+.big{font-size:clamp(40px,5vw,60px);font-weight:800;line-height:1}
+.big small{font-size:20px;font-weight:700}
+
+/* survei */
+.geo svg{width:100%;height:auto;display:block;background:#dfeee6}
+.geo text{font:700 13px Overpass,Arial,sans-serif;fill:var(--ink)}
+.geo .grid{stroke:#b6d2c3;stroke-width:1}
+.geo .grid+text,.geo .deg{font-weight:400;font-size:13px;fill:#3d5a4b}
+.pt{fill:var(--slate);stroke:#fff;stroke-width:2;cursor:pointer;transition:r .2s,fill .2s}
+.pt.on{fill:var(--yellow);stroke:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th{text-align:left;font-weight:600;color:var(--soft);font-size:15px;padding:0 8px 8px;border-bottom:2px solid var(--slate);vertical-align:bottom}
+td{padding:0 8px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+td button{background:none;border:0;padding:13px 0 10px;min-height:44px;width:100%;text-align:left;font-weight:700}
+tr.on td{background:var(--yellow)}
+tbody tr:hover:not(.on) td{background:var(--field)}
+.num{text-align:right}
+
+/* pembibitan */
+.stage{overflow:hidden;border:1px solid var(--line);background:#fff;aspect-ratio:1926/1222;position:relative}
+.stage>div{position:absolute;inset:0;transform-origin:0 0;transition:transform .7s cubic-bezier(.3,.7,.2,1)}
+.stage img{width:100%}
+.ring{position:absolute;width:5.4%;aspect-ratio:1;border:4px solid var(--bad);border-radius:50%;translate:-50% -50%;transition:left .7s,top .7s,opacity .3s}
+ol.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+ol.steps button{display:grid;grid-template-columns:28px 1fr;gap:10px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:13px 8px 10px;min-height:44px}
+ol.steps button:hover{background:#fff}
+ol.steps button[aria-pressed=true]{background:var(--yellow)}
+ol.steps b{font-weight:800}
+
+/* greenhouse */
+.find{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:12px;margin-bottom:22px}
+.find label{display:grid;gap:4px;font-size:15px;font-weight:600}
+select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%232d404a' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;border:2px solid var(--slate);border-radius:0;padding:12px 32px 9px 12px;min-height:46px;width:100%}
+.lanes,.tray{display:block;width:100%;height:auto}
+.lanes{cursor:crosshair}
+.hole{fill:var(--ok);cursor:pointer;transition:r .2s,fill .2s}
+.hole.on{fill:var(--yellow);stroke:var(--ink);stroke-width:2.5}
+.tray text,.lanes text{font:700 14px Overpass,Arial,sans-serif;fill:var(--ink)}
+.addr{font-size:clamp(24px,2.8vw,32px);font-weight:800;line-height:1.2}
+.halo{display:grid;gap:6px}
+.halo div{display:flex;gap:4px;align-items:center}
+.halo div>b{flex:0 0 22px}
+.halo i{height:clamp(24px,3.6vw,42px);background:var(--ok);transition:opacity .25s}
+.halo i.t{background:repeating-linear-gradient(135deg,var(--bad) 0 7px,#d9554c 7px 9px)}
+.halo.r i.t,.halo.t i:not(.t){opacity:.13}
+.pair{display:grid;gap:clamp(24px,4vw,48px);align-items:start}
+@media(min-width:760px){.pair{grid-template-columns:1fr 1fr}}
+.sub{margin-top:clamp(48px,6vw,80px)}
+.sub .head{margin-bottom:22px}
+
+footer{background:var(--slate);color:#fff}
+footer .wrap{display:grid;gap:26px}
+footer dl{grid-template-columns:auto 1fr;font-size:19px}
+footer dt{color:#c3d0d5}
+footer .soft{color:#c3d0d5;font-size:15px}
+
+dialog{border:0;padding:0;max-width:none;max-height:none;width:100%;height:100%;background:#fff}
+dialog::backdrop{background:#0009}
+.dlg{height:100%;display:grid;grid-template-rows:auto 1fr}
+.dlg div:first-child{display:flex;gap:10px;align-items:center;padding:10px max(3vw,14px);border-bottom:1px solid var(--line)}
+.dlg p{flex:1;font-weight:600;line-height:1.3}
+.view{overflow:auto;display:grid;place-items:center;padding:14px}
+.view img{max-width:100%;max-height:calc(100dvh - 100px);width:auto;cursor:zoom-in}
+.view.zoom{place-items:start}.view.zoom img{max-width:none;max-height:none;width:max(1500px,150vw);cursor:zoom-out}
+
+@keyframes wake{0%{fill-opacity:0}35%{fill-opacity:.75}100%{fill-opacity:0}}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes run{to{stroke-dashoffset:-3.6}}
+@media(prefers-reduced-motion:no-preference){
+.plot.wake{animation:wake .9s ease-out both;animation-delay:calc(var(--i)*75ms + .25s)}
+.bed{animation:grow .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*35ms)}
+.flow{animation:run 1.6s linear infinite}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:1019px){.map figcaption{position:static;max-width:none}}
+footer a{overflow-wrap:break-word}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<b>Fatahillah Syafiq</b>
+<nav aria-label="Bagian laman">
+<a href="#lahan">Lahan</a><a href="#petak">Petak percobaan</a><a href="#bedengan">Bedengan</a><a href="#survei">Survei</a><a href="#pembibitan">Pembibitan</a><a href="#greenhouse">Greenhouse</a><a href="#laporan">Laporan</a><a href="#kontak">Kontak</a>
+</nav></div></header>
+
+<main>
+<section class="hero" id="lahan">
+<div class="intro">
+<h1>Denah lahan dan tata letak tanam</h1>
+<p>Gambar kerja Fatahillah Syafiq, agronomis, untuk lahan terbuka, petak percobaan, dan greenhouse pada <span style="white-space:nowrap">2019–2026</span>.</p>
+<p class="tip">Ketuk petak mana pun di peta untuk melihat penggunaannya.</p>
+</div>
+<div class="now"><div class="read" aria-live="polite">
+<strong id="pcode">FR-9-M</strong><span id="puse"></span>
+<button class="go" id="pgo">Lihat tata letaknya</button>
+</div></div>
+<figure class="map">
+<svg id="map" viewBox="0 0 1080 987" preserveAspectRatio="xMidYMid slice" role="group" aria-label="Citra satelit lahan riset dengan 14 petak">
+<image href="img/peta-satelit.webp" width="1080" height="987"/></svg>
+<figcaption>Lahan riset padi 14 petak, Kecamatan Ceper, Klaten, 2024. Utara di sebelah kanan.</figcaption>
+</figure>
+</section>
+
+<section class="band" id="petak"><div class="wrap">
+<div class="head"><h2>Perlakuan diacak di setiap blok</h2>
+<p>Pilih penelitian, lalu ketuk satu perlakuan. Letaknya akan menyala di semua blok, sehingga pengacakannya mudah diperiksa.</p></div>
+<div class="tabs" id="xtabs" role="group" aria-label="Pilih penelitian"></div>
+<div class="cols">
+<div id="xview"></div>
+<div class="side">
+<h3 id="xname"></h3>
+<dl id="xinfo"></dl>
+<div class="chips" id="xchips" role="group" aria-label="Pilih perlakuan"></div>
+<p class="say" id="xsay" aria-live="polite"></p>
+<button class="ghost" id="xorig">Buka gambar asli</button>
+</div></div>
+<figure class="photos"><button data-img="foto-lapangan" data-cap="Tanam bibit, perataan lahan, dan pengendalian OPT di lahan riset Ceper, Juli–Agustus 2024"><img src="img/foto-lapangan.webp" width="1696" height="740" loading="lazy" alt="Tiga foto lapangan: petani menanam bibit padi, meratakan lahan, dan menyemprot tanaman"></button>
+<figcaption><b>Dokumentasi lapangan</b>Foto kegiatan diberi keterangan pekerjaan, tanggal, dan koordinat lokasi lahan.</figcaption></figure>
+</div></section>
+
+<section class="band field" id="bedengan"><div class="wrap">
+<div class="head"><h2>Bedengan mengikuti bentuk lahan</h2>
+<p>Dua lahan jahe merah di Pesantren Mabda Islam, Sukabumi, digambar berskala pada 2022. Bedengan memotong arah lereng supaya aliran air permukaan tertahan.</p></div>
+<div class="tabs" id="btabs" role="group" aria-label="Pilih lahan"><button data-k="A">Site A</button><button data-k="B">Site B</button></div>
+<div class="cols">
+<div class="beds" id="beds"></div>
+<div class="side">
+<div class="big"><span id="barea"></span> <small>m²</small></div>
+<dl><dt>Jumlah bedengan</dt><dd id="bn"></dd><dt>Lebar bedengan</dt><dd>2 m</dd><dt>Lebar parit</dt><dd>0,5 m</dd><dt>Komoditas</dt><dd>Jahe merah</dd><dt>Proyek</dt><dd>Bank Indonesia, pesantren, dan UGM</dd></dl>
+<p class="say" id="bsay" aria-live="polite"></p>
+<button class="ghost" id="borig">Buka gambar asli</button>
+</div></div>
+</div></section>
+
+<section class="band" id="survei"><div class="wrap">
+<div class="head"><h2>Sepuluh titik survei lahan rawa</h2>
+<p>Sawah pasang surut di Kabupaten Pulang Pisau, Kalimantan Tengah, disurvei berdua pada 24–27 Februari 2024 untuk optimasi lahan rawa. Setiap titik dicatat koordinat, luas, pH tanah, dan fotonya.</p></div>
+<div class="cols flip">
+<div class="geo"><svg id="geo" viewBox="0 0 400 600" role="img" aria-label="Peta posisi sepuluh titik survei berdasarkan koordinat"></svg></div>
+<div class="side"><p class="say" id="gsay" style="min-height:0" aria-live="polite"></p>
+<table><thead><tr><th>Desa</th><th>Tanggal</th><th class="num">Luas baku (ha)</th><th class="num">pH tanah</th></tr></thead><tbody id="gt"></tbody></table></div>
+</div></div></section>
+
+<section class="band field" id="pembibitan"><div class="wrap">
+<div class="head"><h2>Alur kerja dibaca langsung di denah</h2>
+<p>Area pembibitan melon The Farmhill, 2025, dibagi menjadi zona berkode. Pilih langkah untuk mendekat ke lokasinya.</p></div>
+<div class="cols">
+<div><div class="stage"><div id="stage"><img src="img/alur-nursery.webp" width="1926" height="1222" alt="Denah area nursery dengan alur pengolahan media semai dan pencucian alat"><span class="ring" id="ring"></span></div></div></div>
+<div class="side"><ol class="steps" id="steps"></ol><button class="ghost" id="whole">Lihat denah utuh</button></div>
+</div>
+<figure class="sub" style="max-width:760px"><button data-img="kolam-semai" data-cap="Layout kolam GH semai: empat kolam berkode A-1, A-2, B-1, dan B-2"><img src="img/kolam-semai.webp" width="1646" height="900" loading="lazy" alt="Layout empat kolam semai berkode A-1, A-2, B-1, dan B-2"></button>
+<figcaption><b>Kolam semai</b>Kode kolam memudahkan pencatatan bibit per kolam.</figcaption></figure>
+</div></section>
+
+<section class="band" id="greenhouse"><div class="wrap">
+<div class="head"><h2>Setiap lubang tanam punya alamat</h2>
+<p>Denah GH-B di Lavaland, 2026, memuat tujuh lajur dengan 46 bak per lajur. Pilih alamatnya, atau ketuk langsung di gambar.</p></div>
+<div class="cols">
+<div>
+<div class="find">
+<label for="s-l">Lajur<select id="s-l"></select></label><label for="s-b">Bak<select id="s-b"></select></label>
+<label for="s-r">Baris<select id="s-r"><option>A<option>B<option>C</select></label><label for="s-n">Lubang<select id="s-n"></select></label></div>
+<svg class="lanes" id="lanes" viewBox="0 0 700 190" role="img" aria-label="Tujuh lajur tanam dengan bak terpilih"></svg>
+</div>
+<div class="side"><p class="addr" id="addr" aria-live="polite"></p>
+<svg class="tray" id="tray" viewBox="0 0 360 200" role="img" aria-label="Susunan sebelas lubang di dalam satu bak"></svg></div>
+</div>
+
+<div class="sub"><div class="head"><h3>Status gejala per kompartemen</h3>
+<p>Peta gejala halo di tepi daun melon pada tujuh lajur. Kompartemen bergaris berarti gejala sudah mengenai seluruh tanaman.</p></div>
+<div class="tabs" id="htabs" role="group" aria-label="Saring status gejala"><button data-k="">Semua</button><button data-k="r">Rendah</button><button data-k="t">Tinggi</button><button class="ghost" data-img="asli-halo" data-cap="Status gejala halo di tepi daun melon. Angka kualitas air dan populasi diburamkan.">Buka gambar asli</button></div>
+<div class="halo" id="halo" role="img" aria-label="Lajur 1 sampai 6 sebagian besar berstatus tinggi, lajur 7 sebagian besar rendah"></div></div>
+
+<div class="sub pair">
+<figure><button data-img="sebaran-layu" data-cap="Sebaran tanaman bergejala layu busuk akar per lajur dan bak, Februari 2026"><img src="img/sebaran-layu.webp" width="1280" height="1835" loading="lazy" alt="Denah lajur dan bak dengan titik merah pada tanaman bergejala layu"></button>
+<figcaption><b>Sebaran layu busuk akar</b>Titik merah menandai tanaman bergejala, sehingga tim tahu tanaman mana yang harus diperiksa.</figcaption></figure>
+<div style="display:grid;gap:clamp(24px,4vw,48px)">
+<figure><button data-img="tali-rambat" data-cap="Sketsa tali rambat GH-A, tampak atas dan tampak samping"><img src="img/tali-rambat.webp" width="1696" height="991" loading="lazy" alt="Sketsa tali rambat tampak atas dan tampak samping"></button>
+<figcaption><b>Tali rambat</b>Posisi dua baris tanaman dan talinya, dari atas dan dari samping.</figcaption></figure>
+<figure><button data-img="skema-irigasi" data-cap="Skema dosing, distribusi, dan sirkulasi air nutrisi GH-A. Nama komponen diburamkan."><img src="img/skema-irigasi.webp" width="1800" height="1273" loading="lazy" alt="Skema aliran air nutrisi ke tujuh lajur tanam dengan nama komponen diburamkan"></button>
+<figcaption><b>Skema irigasi</b>Alur air dari ruang pompa ke tujuh lajur dan kembali. Nama komponen diburamkan karena data perusahaan.</figcaption></figure></div>
+</div></div></section>
+
+<section class="band field" id="laporan"><div class="wrap">
+<div class="head"><h2>Hasil lapangan ditulis menjadi laporan</h2>
+<p>Halaman depan dua laporan ini memperlihatkan susunan dan cara penyajian data. Angka, tanggal, dan nama rekan kerja diburamkan.</p></div>
+<div class="pair">
+<figure><button data-img="laporan-opt" data-cap="Laporan monitoring OPT. Angka diburamkan."><img src="img/laporan-opt.webp" width="1100" height="1454" loading="lazy" alt="Halaman depan laporan analisis data monitoring OPT dengan angka diburamkan"></button>
+<figcaption><b>Laporan monitoring OPT</b>Insidensi penyakit per lajur, analisis sebaran, dan status kewaspadaan.</figcaption></figure>
+<figure><button data-img="laporan-pembibitan" data-cap="Laporan pelaksanaan pembibitan. Angka dan nama diburamkan."><img src="img/laporan-pembibitan.webp" width="1100" height="1590" loading="lazy" alt="Halaman depan laporan pelaksanaan pembibitan dengan angka dan nama diburamkan"></button>
+<figcaption><b>Laporan pembibitan</b>Identitas kegiatan, persiapan bahan, dan realisasi kebutuhan semai.</figcaption></figure>
+</div></div></section>
+</main>
+
+<footer class="band" id="kontak"><div class="wrap">
+<h2>Hubungi Fatahillah Syafiq</h2>
+<dl><dt>WhatsApp</dt><dd><a href="https://wa.me/6285781802382">0857-8180-2382</a></dd><dt>Email</dt><dd><a href="mailto:ftsyafiq@gmail.com">ftsyafiq@gmail.com</a></dd><dt>Portofolio</dt><dd><a href="https://syafiqsp.github.io/portofolio/">syafiqsp.github.io/<wbr>portofolio</a></dd></dl>
+<p class="soft">Plot, bedengan, peta gejala, dan titik tanam di laman ini digambar ulang dari gambar aslinya supaya bisa diketuk.</p>
+</div></footer>
+
+<dialog id="dlg" aria-label="Gambar ukuran penuh"><div class="dlg"><div><p id="dcap"></p><button class="ghost" id="dzoom">Perbesar</button><button class="ghost" id="dclose">Tutup</button></div><div class="view" id="dview"><img id="dimg" alt=""></div></div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+const press=(box,fn)=>box.querySelectorAll('button[data-k]').forEach(b=>b.setAttribute('aria-pressed',fn(b.dataset.k)));
+
+/* gambar ukuran penuh */
+const zoom=on=>{$('dview').classList.toggle('zoom',on);$('dzoom').textContent=on?'Kecilkan':'Perbesar'};
+const show=(img,cap)=>{$('dimg').src='img/'+img+'.webp';$('dimg').alt=cap;$('dcap').textContent=cap;zoom(false);$('dlg').showModal()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-img]');if(b)show(b.dataset.img,b.dataset.cap)});
+$('dclose').onclick=()=>$('dlg').close();
+$('dzoom').onclick=$('dimg').onclick=()=>zoom(!$('dview').classList.contains('zoom'));
+
+/* petak percobaan */
+const X={
+varietas:{tab:'Uji varietas padi',name:'Enam varietas padi di tiga petak',info:[['Kode','KLT-ST-RCE-002'],['Lokasi','Ceper, Klaten'],['Tahun','2024'],['Peran','Research Officer, Yayasan Edu Farmers']],img:'asli-varietas',
+ rows:[['FR-9-M',['Inpari 32','Mapan P.05','Bridantara','Pahisa 01','Brang Biji','Sembada 188']],['FR-9-N',['Bridantara','Brang Biji','Inpari 32','Sembada 188','Pahisa 01','Mapan P.05']],['FR-9-F',['Pahisa 01','Sembada 188','Mapan P.05','Brang Biji','Bridantara','Inpari 32']]]},
+rce004:{tab:'RP-RCE-004',name:'Enam perlakuan padi, UB0 sampai UB40',info:[['Kode','RP-RCE-004'],['Lokasi','Ceper, Klaten'],['Tahun','2024'],['Peran','Research Officer, Yayasan Edu Farmers']],img:'asli-rce004',
+ rows:[['FR-9-J',['UB0','UB14','UB30','UB21','UB7','UB40']],['FR-9-K',['UB30','UB21','UB7','UB40','UB0','UB14']],['FR-9-L',['UB7','UB40','UB0','UB14','UB30','UB21']]]},
+rce005:{tab:'RP-RCE-005',name:'Tujuh perlakuan padi, termasuk kontrol',info:[['Kode','RP-RCE-005'],['Lokasi','Ceper, Klaten'],['Tahun','2024'],['Peran','Research Officer, Yayasan Edu Farmers']],img:'asli-rce005',
+ rows:[['FR-9-J',['Combi','Kontrol','NS','NMg','NCa','N','NP']],['FR-9-K',['N','NS','NP','NCa','Combi','NMg','Kontrol']],['FR-9-L',['Kontrol','NP'],['Combi','NS','NCa','NMg','N']]]},
+jagung:{tab:'Pupuk jagung',name:'Lima dosis pupuk jagung di tiga blok',info:[['Kode','RP-MZE-013'],['Lokasi','Mlese, Ceper, Klaten'],['Tahun','2024'],['Rancangan','Acak kelompok, 3 blok'],['Peran','Research Officer, Yayasan Edu Farmers']],img:'asli-jagung',corn:1},
+skripsi:{tab:'Skripsi padi',name:'Percobaan pot padi sawah',info:[['Lokasi','Kebun Percobaan Tridharma, Bantul'],['Tahun','2019–2020'],['Rancangan','Acak kelompok lengkap, 3 blok'],['Ukuran','30 unit, 8 pot per unit'],['Jarak','50 cm antarunit dan antarblok'],['Peran','Peneliti, skripsi S1 Agronomi UGM']],img:'asli-skripsi',
+ cols:[['Blok I',['N3F3','N3F1','N2F3','N2F1','N1F1','K','N1F3','N3F2','N2F2','N1F2']],['Blok II',['N2F1','N2F2','K','N2F3','N3F1','N1F3','N3F2','N3F3','N1F1','N1F2']],['Blok III',['N3F1','N1F3','N2F3','N2F1','N3F3','N3F2','N2F2','N1F2','N1F1','K']]]}};
+const cx=[154,229,303,391,465,540],CORN=[];
+const corn=(b,cs,y,h,ts)=>ts.forEach((t,i)=>CORN.push({b,t,x:cx[cs+i],w:cx[cs+i]===303?74:75,y,h}));
+corn('Blok I',0,96,92,['N200','N150','N100']);corn('Blok II',0,188,28,['N0','N200','N100']);corn('Blok II',0,239,48,['N0','N200','N100']);corn('Blok III',0,287,61,['N200','N150','N0']);
+corn('Blok I',3,96,67,['N0','N250']);corn('Blok II',3,163,53,['N150','N250']);corn('Blok II',3,239,28,['N150','N250']);corn('Blok III',3,267,81,['N250','N100']);
+const px=v=>((v-154)/386*100).toFixed(2)+'%',pw=v=>(v/386*100).toFixed(2)+'%',py=v=>((v-96)/252*100).toFixed(2)+'%',ph=v=>(v/252*100).toFixed(2)+'%';
+const cell=(t,at,st='')=>`<button class="cell" data-t="${t}" aria-label="${t}, ${at}" style="${st}"><i>${t}</i></button>`;
+let xk='varietas',xt='';
+const pos=()=>{const d=X[xk];
+ if(d.corn)return`${xt} mendapat satu tempat di tiap blok. Di Blok II plotnya terbagi dua oleh saluran drainase.`;
+ return`${xt} berada di `+(d.rows||d.cols).map(([b,...r])=>`${b} urutan ke-${r.flat().indexOf(xt)+1}`).join(', ').replace(/, ([^,]*)$/,', dan $1')+'.'};
+const mark=t=>{xt=t;document.querySelectorAll('#xview .cell,#xchips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));$('xsay').textContent=pos()};
+const exp=(k,t)=>{xk=k;const d=X[k];press($('xtabs'),v=>v===k);$('xname').textContent=d.name;
+ $('xinfo').innerHTML=d.info.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');
+ let h,all;
+ if(d.rows){all=d.rows[0].slice(1).flat();h=d.rows.map(([b,...r])=>`<div class="row"><span>${b}</span><div>${r.map(c=>`<div class="cells${r.length>1?' low':''}">${c.map((v,i)=>cell(v,b)).join('')}</div>`).join('')}</div></div>`).join('')+'<p class="soft" style="font-size:15px">Utara di sebelah kanan.</p>'}
+ else if(d.cols){all=['N1F1','N1F2','N1F3','N2F1','N2F2','N2F3','N3F1','N3F2','N3F3','K'];h='<div class="pots">'+d.cols.map(c=>`<span class="colh">${c[0]}</span>`).join('')+d.cols[0][1].map((_,i)=>d.cols.map(c=>cell(c[1][i],c[0])).join('')).join('')+'</div><p class="soft" style="font-size:15px;padding-top:12px">Utara di sebelah kiri. N takaran Urea, F frekuensi pemupukan, K kontrol.</p>'}
+ else{all=['N0','N100','N150','N200','N250'];
+  const bl=(t,y,h2,s)=>`<span class="bl" style="top:${py(y)};height:${ph(h2)};${s}">${t}</span>`;
+  h='<div class="corn">'+bl('Blok I',96,92,'left:-52px')+bl('Blok II',188,99,'left:-52px')+bl('Blok III',287,61,'left:-52px')+bl('Blok I',96,67,'left:calc(100% + 8px)')+bl('Blok II',163,104,'left:calc(100% + 8px)')+bl('Blok III',267,81,'left:calc(100% + 8px)')
+  +`<span class="road" style="left:${px(377)};width:${pw(14)};top:0;height:100%"></span>`+CORN.map(c=>cell(c.t,c.b,`left:${px(c.x)};width:${pw(c.w)};top:${py(c.y)};height:${ph(c.h)}`)).join('')
+  +`<span class="water" style="top:${py(216)};height:${ph(23)}">Saluran drainase</span></div>`}
+ $('xview').innerHTML=h;
+ $('xchips').innerHTML=all.map(t=>`<button data-t="${t}">${t}</button>`).join('');
+ mark(t||all[0])};
+$('xtabs').innerHTML=Object.entries(X).map(([k,d])=>`<button data-k="${k}">${d.tab}</button>`).join('');
+$('xtabs').onclick=e=>{const b=e.target.closest('button');if(b)exp(b.dataset.k)};
+$('xview').onclick=$('xchips').onclick=e=>{const b=e.target.closest('[data-t]');if(b)mark(b.dataset.t)};
+$('xorig').onclick=()=>show(X[xk].img,'Gambar asli: '+X[xk].name);
+exp('varietas');
+
+/* peta satelit */
+const P={A:'366,217 678,88 756,306 640,352 540,382 480,406 462,402 440,384',B:'492,408 560,384 640,356 758,314 786,392 688,432 640,424 560,456 520,470',C:'522,474 640,428 690,436 788,398 822,484 740,526 690,546 610,540 508,578 500,548',D:'514,580 612,546 700,548 824,490 848,554 760,580 640,616 530,654',E:'544,660 640,622 760,586 850,560 886,660 800,690 740,710 684,698 570,742 552,700',F:'570,742 684,702 740,714 890,668 922,712 946,776 850,784 700,796 632,820 600,796 574,764',G:'898,790 946,786 990,870 978,886 944,886 918,876 914,830',H:'640,822 700,798 800,800 850,788 892,790 912,842 916,890 872,914 834,902 800,862 740,846 652,852',I:'620,894 650,856 740,850 786,862 830,906 770,918 708,950 660,944 624,916',J:'33,361 362,221 437,384 340,430 240,468 180,488 108,500',K:'126,520 180,491 245,470 340,432 440,390 462,406 484,412 514,472 496,548 502,572 428,604 376,588 250,622 184,650 130,548',L:'196,666 255,628 376,596 428,606 508,578 530,656 484,680 400,708 340,716 262,744',M:'272,740 340,718 400,712 484,684 536,672 564,764 500,790 440,806 380,834 326,830 300,780',N:'368,842 440,812 500,794 566,772 606,806 634,830 632,868 586,880 578,904 520,918 478,936 430,890 400,878'};
+const use=k=>'MNF'.includes(k)?['Dipakai untuk uji enam varietas padi, KLT-ST-RCE-002.','varietas']:'JKL'.includes(k)?['Dipakai untuk penelitian RP-RCE-004 dan RP-RCE-005.','rce004']:'AB'.includes(k)?['Dipakai untuk penelitian KLT-TP-RCE-003, dibagi menjadi TP5 dan TP4.','']:['Bagian dari lahan riset. Tata letak plotnya tidak ditampilkan di laman ini.',''];
+let go='varietas';
+const pick=k=>{document.querySelectorAll('.plot').forEach(p=>p.setAttribute('aria-pressed',p.dataset.p===k));$('pcode').textContent='FR-9-'+k;const u=use(k);$('puse').textContent=u[0];go=u[1];$('pgo').hidden=!go};
+Object.entries(P).forEach(([k,pts],i)=>{const g=document.createElementNS(NS,'polygon');g.setAttribute('points',pts);g.setAttribute('class','plot wake');g.setAttribute('style','--i:'+i);g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label','Petak FR-9-'+k);g.dataset.p=k;g.onanimationend=()=>g.classList.remove('wake');g.onclick=()=>pick(k);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(k)}};$('map').append(g)});
+pick('M');
+$('pgo').onclick=()=>{exp(go);$('petak').scrollIntoView()};
+
+/* bedengan */
+const S={A:{area:'1.405',n:14,w:35,h:43.5,img:'asli-site-a',edge:'0,0 10,0 10,5 27,5 35,22.25 35,43.5 0,43.5',
+  dim:[[5,-.7,'10 m'],[18.5,4.3,'17 m'],[33.6,13,'19,01 m',65],[36.3,33,'21,25 m',90],[17.5,45.2,'35 m'],[-.7,22,'43,5 m',-90]],top:x=>x<10?0:x<=27?5:5+(x-27)*2.15625,bot:()=>43.5,arrow:[19,2,30],arrowText:'Arah lereng'},
+ B:{area:'598',n:10,w:24.25,h:31,img:'asli-site-b',edge:'0,0 24.25,0 24,18 10,18 10,31 0,31',
+  dim:[[12,-.7,'24,25 m'],[25.4,9,'18 m',90],[17,19.4,'14 m'],[11.3,25,'13 m',90],[5,32.6,'10 m'],[-.7,15.5,'31 m',-90]],top:()=>0,bot:x=>x<10?31:18,arrow:[13,23,23],arrowText:'Arah lereng'}};
+let bk='A';
+const bed=k=>{bk=k;const s=S[k];press($('btabs'),v=>v===k);$('barea').textContent=s.area;$('bn').textContent=k==='A'?'14':'10, satu lebih sempit';
+ let g='';for(let i=0;i<s.n;i++){const a=.25+i*2.5,b=Math.min(a+2,s.w-.5),m=.25,p=[[a,s.bot(a+.5)-m],[a,s.top(a)+m+(s.top(a)>5?.5:0)]];
+  if(a<27&&b>27&&k==='A')p.push([27,5.25]);
+  p.push([b,s.top(b)+m+(s.top(b)>5?.5:0)],[b,s.bot(a+.5)-m]);
+  g+=`<polygon class="bed" data-i="${i+1}" style="--i:${i}" points="${p.map(q=>q.join()).join(' ')}"/>`}
+ const [ax,ay,az]=s.arrow;
+ $('beds').innerHTML=`<svg viewBox="-3 -2.4 ${s.w+6.6} ${s.h+5.6}" role="img" aria-label="Denah Site ${k} dengan ${s.n} bedengan"><polygon points="${s.edge}" fill="#8f7452" stroke="#141b1e" stroke-width=".14"/>${g}${s.dim.map(([x,y,t,r])=>`<text x="${x}" y="${y}" text-anchor="middle"${r?` transform="rotate(${r} ${x} ${y})"`:''}>${t}</text>`).join('')}<path class="flow" d="M${ax} ${ay}H${az}"/><path d="M${az} ${ay-.65}l1.5 .65l-1.5 .65z" fill="#2a7fa8"/><text x="${ax}" y="${ay-.8}">${s.arrowText}</text><g transform="translate(${k==='A'?33.6:21.5} ${k==='A'?5.6:27.5})"><path d="M0 -2.2L1 .6L0 0L-1 .6z" fill="#141b1e"/><text y="2" text-anchor="middle">Utara</text></g></svg>`;
+ pb(1)};
+const pb=i=>{const s=S[bk];document.querySelectorAll('.bed').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));$('bsay').textContent=`Bedengan ${i} dari ${s.n}, dihitung dari sisi barat. Memanjang utara–selatan.`};
+$('btabs').onclick=e=>{const b=e.target.closest('button');if(b)bed(b.dataset.k)};
+$('beds').onclick=$('beds').onpointerover=e=>{const b=e.target.closest('.bed');if(b)pb(+b.dataset.i)};
+$('borig').onclick=()=>show(S[bk].img,'Gambar asli: PP Mabda Islam, Site '+bk);
+bed('A');
+
+/* survei */
+const G=[['Sanggang',24,5,41.9,11,43.1,'55,72','5,7'],['Sanggang',24,5,13.1,11,36.8,'75,59','5'],['Pantik',25,6,29,13,22.9,'–','5'],['Pantik',25,7,12,14,9.5,'342,67','4,5'],['Tahai Jaya',26,2,43.8,11,11.9,'28,85','5'],['Tahai Jaya',26,2,29.4,11,17.2,'40,19','5'],['Tahai Jaya',26,2,15,11,7.4,'40,53','5'],['Tahai Jaya',26,1,56,11,4.3,'49,88','5'],['Tahai Jaya',26,2,4.7,12,10.3,'35,18','4,5'],['Tahai Baru',27,2,35,12,8.2,'70,76','5']];
+const gx=m=>(m-10.4)*92,gy=m=>(m-1.4)*92;
+const pad=(m,s)=>String(m).padStart(2,'0')+"'"+s.toFixed(1).replace('.',',').padStart(4,'0')+'"';
+let gs='';for(let m=2;m<8;m++)gs+=`<path class="grid" d="M0 ${gy(m)}H400"/><text class="deg" x="394" y="${gy(m)-5}" text-anchor="end">3°0${m}' LS</text>`;
+for(let m=11;m<15;m++)gs+=`<path class="grid" d="M${gx(m)} 0V600"/><text class="deg" x="${gx(m)+4}" y="592">114°${m}' BT</text>`;
+gs+=[['Tahai Jaya',11.33,1.8],['Tahai Baru',12.3,2.75],['Sanggang',11.9,5.5],['Pantik',13.0,6.95]].map(([t,x,y])=>`<text x="${gx(x)}" y="${gy(y)}" style="font-size:16px">${t}</text>`).join('');
+gs+=`<path d="M16 540V548H${16+92*2/1.853}V540" fill="none" stroke="#141b1e" stroke-width="2"/><text x="16" y="532">2 km</text>`;
+$('geo').innerHTML=gs+G.map((p,i)=>`<circle class="pt" data-i="${i}" r="8" cx="${gx(p[4]+p[5]/60).toFixed(1)}" cy="${gy(p[2]+p[3]/60).toFixed(1)}"><title>${p[0]}</title></circle>`).join('');
+$('gt').innerHTML=G.map((p,i)=>`<tr data-i="${i}"><td><button>${p[0]}</button></td><td>${p[1]} Feb</td><td class="num">${p[6]}</td><td class="num">${p[7]}</td></tr>`).join('');
+const pg=i=>{const p=G[i];document.querySelectorAll('.pt,#gt tr').forEach(e=>{const on=+e.dataset.i===i;e.classList.toggle('on',on);if(e.tagName==='circle')e.setAttribute('r',on?12:8)});$('gsay').textContent=`Desa ${p[0]}: 3°${pad(p[2],p[3])} LS, 114°${pad(p[4],p[5])} BT.`};
+$('geo').onclick=$('gt').onclick=e=>{const b=e.target.closest('[data-i]');if(b)pg(+b.dataset.i)};
+pg(3);
+
+/* pembibitan */
+const L=[[1859,293,'Bongkar muat dan semai benih'],[1722,517,'Pengayakan cocopeat'],[1721,971,'Pengocoran cocopeat'],[1221,691,'Pencampuran media'],[879,691,'Pencacahan peat moss'],[418,985,'Steam media semai'],[264,703,'Stok media dan netpot bersih']];
+$('steps').innerHTML=L.map((s,i)=>`<li><button data-k="${i}"><b>${i+1}</b><span>${s[2]}</span></button></li>`).join('');
+const step=i=>{press($('steps'),v=>+v===i);const s=L[i];$('ring').style.opacity=s?1:0;if(!s){$('stage').style.transform='none';return}
+ const x=s[0]/1926*100,y=s[1]/1222*100,z=2,c=v=>Math.min(100*(z-1),Math.max(0,v*z-50));
+ $('ring').style.left=x+'%';$('ring').style.top=y+'%';$('stage').style.transform=`translate(${-c(x)}%,${-c(y)}%) scale(${z})`};
+$('steps').onclick=e=>{const b=e.target.closest('button');if(b)step(+b.dataset.k)};
+$('whole').onclick=()=>step(-1);step(-1);
+
+/* titik tanam */
+const R=['I','II','III','IV','V','VI','VII'],T={l:2,b:12,r:'B',n:4};
+$('s-l').innerHTML=R.map((r,i)=>`<option value="${i}">${r}`).join('');$('s-b').innerHTML=Array.from({length:46},(_,i)=>`<option>${i+1}`).join('');
+const LX=34,LW=(700-LX)/46,odd=r=>r!=='B';
+$('lanes').innerHTML=R.map((r,i)=>`<text x="0" y="${i*27+17}">${r}</text><rect x="${LX}" y="${i*27+3}" width="${LW*46}" height="19" fill="#2d404a"/>`).join('')+Array.from({length:45},(_,i)=>`<path d="M${LX+LW*(i+1)} 0V190" stroke="#fff" stroke-width="1.6"/>`).join('')+'<rect id="lsel" fill="#f9bd2f" stroke="#141b1e" stroke-width="2"/>';
+const draw=()=>{if(odd(T.r)!==(T.n%2===1))T.n=odd(T.r)?1:2;
+ $('s-l').value=T.l;$('s-b').value=T.b;$('s-r').value=T.r;$('s-n').innerHTML=(odd(T.r)?[1,3,5,7]:[2,4,6]).map(n=>`<option>${n}`).join('');$('s-n').value=T.n;
+ const q=$('lsel');q.setAttribute('x',LX+LW*(T.b-1)-2);q.setAttribute('y',T.l*27);q.setAttribute('width',LW+4);q.setAttribute('height',25);
+ $('addr').textContent=`Lajur ${R[T.l]}, bak ${T.b}, baris ${T.r}, lubang ${T.n}`;
+ let s='<rect x="30" y="28" width="326" height="168" fill="#f3f4f1" stroke="#2d404a" stroke-width="2"/>';
+ for(let n=1;n<8;n++)s+=`<text x="${20+n*43.5}" y="17" text-anchor="middle">${n}</text>`;
+ [...'ABC'].forEach((r,i)=>{s+=`<text x="4" y="${67+i*50}">${r}</text>`;(odd(r)?[1,3,5,7]:[2,4,6]).forEach(n=>{const on=r===T.r&&n===T.n;s+=`<circle class="hole${on?' on':''}" data-r="${r}" data-n="${n}" cx="${20+n*43.5}" cy="${62+i*50}" r="${on?17:12}"/>`})});
+ $('tray').innerHTML=s};
+$('s-l').onchange=e=>{T.l=+e.target.value;draw()};$('s-b').onchange=e=>{T.b=+e.target.value;draw()};$('s-r').onchange=e=>{T.r=e.target.value;draw()};$('s-n').onchange=e=>{T.n=+e.target.value;draw()};
+$('tray').onclick=e=>{const c=e.target.closest('.hole');if(c){T.r=c.dataset.r;T.n=+c.dataset.n;draw()}};
+$('lanes').onclick=e=>{const b=$('lanes').getBoundingClientRect(),x=(e.clientX-b.left)/b.width*700,y=(e.clientY-b.top)/b.height*190;if(x<LX)return;T.b=Math.min(46,Math.floor((x-LX)/LW)+1);T.l=Math.min(6,Math.max(0,Math.floor(y/27)));draw()};
+draw();
+
+/* gejala */
+const W=[199,...Array(11).fill(121),199],W4=[74,110,...Array(11).fill(121),110,74],low={1:[1,2],2:[1,2],3:[1],4:[1],5:[1,2],6:[1,2,3,4],7:[1,2,3,4,5,6,7,8,10,11,12,13]};
+$('halo').innerHTML=[1,2,3,4,5,6,7].map(r=>`<div><b>${r}</b>${(r===4?W4:W).map((w,i)=>`<i class="${low[r].includes(i+1)?'':'t'}" style="flex:${w} 1 0"></i>`).join('')}</div>`).join('');
+const hf=k=>{press($('htabs'),v=>v===k);$('halo').className='halo '+k};
+$('htabs').onclick=e=>{const b=e.target.closest('[data-k]');if(b)hf(b.dataset.k)};hf('');
+
+/* penanda bagian */
+const links=[...document.querySelectorAll('nav a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{const on=a.hash==='#'+e.target.id;if(on){a.setAttribute('aria-current','true');const n=a.parentElement;n.scrollLeft=a.offsetLeft-n.offsetLeft-40}else a.removeAttribute('aria-current')})}),{rootMargin:'-30% 0px -65%'});
+links.forEach(a=>spy.observe(document.querySelector(a.hash)));
+}
+</script>
+</body>
+</html>
